@@ -1,0 +1,21 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Virtual environment
+venv/
+env/
+
+# IDE files
+.vscode/
+.idea/
+
+# JSON data files (optional, include if you want homework data tracked)
+exercise2/data/flowers.json
+exercise2/data/invoices.json
+
+# OS files
+.DS_Store
+Thumbs.db
