@@ -1,0 +1,16 @@
+[
+  {
+    "species": "Rose",
+    "id": "f1",
+    "cutting_date": "2026-02-10",
+    "quality": "Premium",
+    "price": 4.99
+  },
+  {
+    "species": "Tulip",
+    "id": "f2",
+    "cutting_date": "2026-02-12",
+    "quality": "Standard",
+    "price": 2.99
+  }
+]

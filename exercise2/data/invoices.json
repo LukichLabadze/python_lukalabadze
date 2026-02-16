@@ -1,0 +1,12 @@
+[
+  {
+    "customer_name": "Ana",
+    "id": "i1",
+    "sales_date": "2026-02-13",
+    "bouquet_flower_ids": [
+      "f1",
+      "f2"
+    ],
+    "sales_price": 9.58
+  }
+]
